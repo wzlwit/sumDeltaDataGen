@@ -1,0 +1,10 @@
+# Project dependencies
+PyQt6>=6.6
+deltalake>=0.15
+azure-storage-file-datalake>=12.14
+azure-identity>=1.15
+polars>=0.20
+pyodbc>=5.0
+
+# System requirement (not pip-installable):
+# - ODBC Driver 17 for SQL Server (https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server)

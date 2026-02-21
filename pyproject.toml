@@ -1,0 +1,18 @@
+[project]
+name = "sumDeltaDataGen"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "PyQt6>=6.6",
+    "deltalake>=0.15",
+    "azure-storage-file-datalake>=12.14",
+    "azure-identity>=1.15",
+    "polars>=0.20",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
